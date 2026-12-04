@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/sanushi69/u-adzinsyariif-the-router-s-alibi-28df300e/rank.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e)
 [![reward](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/sanushi69/u-adzinsyariif-the-router-s-alibi-28df300e/reward.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e)
 
-The Router's Alibi, entry 2 — the router's excuse for dropping a call at the worst moment: it dropped you mid-sentence on purpose, because every great show ends on a cliffhanger and your call was its season finale.
+Entry 2 turns the dropped call into showmanship: the router cut you off mid-sentence on purpose, staging your conversation as a season finale that ends on a cliffhanger instead of a glitch.
 
 ## Run it
 
